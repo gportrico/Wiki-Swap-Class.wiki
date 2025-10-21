@@ -1,4 +1,4 @@
-# ⚙️ Guia de Instalação e Execução
+#Guia de Instalação e Execução
 
 ### 🔹 Pré-requisitos
 Antes de iniciar, garanta que as seguintes ferramentas estejam instaladas no seu ambiente:
