@@ -94,6 +94,3 @@ CREATE DATABASE vendas_universitarias;
 1. Iniciar todos os microserviços do back-end.
 2. Executar o app no Expo.
 3. Testar as rotas e funcionalidades conectadas.
-
-```
-
