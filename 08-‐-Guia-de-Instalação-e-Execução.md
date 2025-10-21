@@ -84,7 +84,9 @@ npx expo start
 2. Crie o banco de dados utilizado pelos microserviços:
 
 ```sql
-CREATE DATABASE vendas_universitarias;
+createdb -U postgres db_product
+createdb -U postgres db_currency
+createdb -U postgres db_user
 ```
 
 ---
