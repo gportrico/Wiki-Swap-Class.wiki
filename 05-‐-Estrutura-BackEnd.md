@@ -8,7 +8,6 @@ O back-end é implementado em **Java 17 com Spring Boot**, utilizando uma arquit
 
 ```bash
 SwapClass-Microservices/
-├── .vscode/                # Configurações do Visual Studio Code
 ├── auth-service/           # Serviço de autenticação
 ├── config-service/         # Serviço de configuração centralizada
 ├── configs/                # Arquivos de configuração
