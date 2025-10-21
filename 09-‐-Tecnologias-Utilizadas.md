@@ -19,5 +19,4 @@ O projeto combina tecnologias modernas tanto no front-end quanto no back-end, pr
 
 ### 🧰 Outras Ferramentas
 - **GitHub** — versionamento e documentação.
-- **Postman / Insomnia** — testes de endpoints.
-- **VS Code / IntelliJ** — IDEs de desenvolvimento.
+- **Postman / cURL** — testes de endpoints.
