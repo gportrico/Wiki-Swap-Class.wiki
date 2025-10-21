@@ -6,7 +6,7 @@ Este aplicativo tem como objetivo facilitar a compra e venda de itens pessoais e
 > Este projeto foi desenvolvido como parte de uma disciplina universitária, integrando conceitos de desenvolvimento mobile, back-end em microserviços e integração com banco de dados relacional.
 
 🔗 **Sumário**
-- [Visão Geral](./Visão-Geral)
+- [02 - Visão Geral](./Visão-Geral)
 - [Tecnologias Utilizadas](./Tecnologias-Utilizadas)
 - [Arquitetura do Sistema](./Arquitetura-do-Sistema)
 - [Guia de Instalação e Execução](./Guia-de-Instalação-e-Execução)
