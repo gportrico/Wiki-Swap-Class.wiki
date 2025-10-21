@@ -6,7 +6,7 @@ Esta página funciona como índice central para as funcionalidades do projeto Sw
 
 ## 🔹 Back-end
 
-- [Funcionalidades do Back-end](./Funcionalidades-Principais-BackEnd)  
+- [[07 ‐ Funcionalidades Principais Back‐End]] 
   Descreve as funcionalidades de cada microserviço, incluindo autenticação, produtos, pedidos, conversão de moedas, gateway, discovery e configuração centralizada.
 
 ---
