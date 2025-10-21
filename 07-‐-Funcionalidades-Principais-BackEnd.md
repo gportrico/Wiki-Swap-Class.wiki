@@ -6,7 +6,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 auth-service (Autenticação e Usuários)
+## 🛡️ auth-service (Autenticação e Usuários)
 
 - Registro de novos usuários  
 - Login de usuários com autenticação JWT  
@@ -15,7 +15,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 product-service (Produtos)
+## 📦 product-service (Produtos)
 
 - Cadastro de novos produtos disponíveis para troca  
 - Edição e remoção de produtos existentes  
@@ -24,20 +24,20 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 greeting-service (Mensagens de Saudação)
+## 👋 greeting-service (Mensagens de Saudação)
 
 - Exposição de mensagens de saudação personalizadas  
 
 ---
 
-## 🔹 currency-service (Conversão de Moedas)
+## 🪙 currency-service (Conversão de Moedas)
 
 - Conversão de valores entre diferentes moedas  
 - Consulta de taxas de câmbio atuais (integração com APIs externas)
 
 ---
 
-## 🔹 discovery-service (Eureka Server)
+## 🔍 discovery-service (Eureka Server)
 
 - Registro automático de todos os microserviços  
 - Descoberta dinâmica de serviços disponíveis  
@@ -45,7 +45,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 gateway-service (API Gateway)
+## 🚪 gateway-service (API Gateway)
 
 - Ponto único de entrada para todas as requisições externas  
 - Roteamento das requisições para o microserviço correto  
@@ -53,7 +53,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 config-service (Configuração Centralizada)
+## ⚙️ config-service (Configuração Centralizada)
 
 - Centraliza arquivos de configuração para todos os microserviços  
 - Permite atualização de propriedades sem reiniciar os serviços  
@@ -61,7 +61,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## Observações Finais
+## 📝 Observações Finais
 
 - Cada microserviço possui **responsabilidade única**, seguindo o padrão de arquitetura de microserviços.  
 - As funcionalidades do back-end são **expostas via APIs REST** e consumidas pelo front-end.  
