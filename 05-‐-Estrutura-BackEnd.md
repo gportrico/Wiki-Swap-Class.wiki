@@ -4,7 +4,7 @@
 
 O back-end é implementado em **Java 17 com Spring Boot**, utilizando uma arquitetura de **microserviços**. Cada serviço é independente e possui sua própria estrutura de pastas.
 
-### 🔹 Estrutura Geral do Repositório
+### 📂 Estrutura Geral do Repositório
 
 ```bash
 SwapClass-Microservices/
@@ -19,7 +19,7 @@ SwapClass-Microservices/
 └── README.md               # Documentação principal
 ```
 
-### 🔹 Estrutura Interna de Cada Microserviço
+### 🏗️ Estrutura Interna de Cada Microserviço
 
 Cada microserviço segue uma estrutura padrão:
 
@@ -46,7 +46,7 @@ src/
                     └── [testes-unitarios]
 ```
 
-### 🔹 Observações
+### 📝 Observações
 
 * **Controller:** Define os endpoints REST que expõem a API do serviço.
 * **Service:** Contém a lógica de negócio do serviço.
