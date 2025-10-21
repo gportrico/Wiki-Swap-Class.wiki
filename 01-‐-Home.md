@@ -16,12 +16,12 @@ Este aplicativo tem como objetivo facilitar a compra e venda de itens pessoais e
 
 - [[03 ‐ Arquitetura do Sistema]]
 - [[04 ‐ Estrutura do Projeto]]
-- [[05 ‐ Estrutura Back-End]]
+- [[05 ‐ Estrutura BackEnd]]
 
 ## ⚙️ Funcionalidades
 
 - [[06 ‐ Funcionalidades Principais]]
-- [[07 ‐ Funcionalidades Principais Back-End]]
+- [[07 ‐ Funcionalidades Principais BackEnd]]
 
 ## 🛠️ Guia
 
