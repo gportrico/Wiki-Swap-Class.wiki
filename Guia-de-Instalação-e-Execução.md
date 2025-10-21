@@ -1,6 +1,3 @@
-## ⚙️ **Guia de Instalação e Execução**
-
-````markdown
 # Guia de Instalação e Execução
 
 ### 🔹 Pré-requisitos
