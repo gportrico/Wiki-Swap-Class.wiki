@@ -24,19 +24,9 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 ---
 
-## 🔹 order-service (Pedidos e Trocas)
-
-- Criação de pedidos de troca entre usuários  
-- Atualização do status do pedido (pendente, aceito, concluído, cancelado)  
-- Listagem de histórico de pedidos por usuário  
-- Integração com product-service para verificar disponibilidade do item
-
----
-
 ## 🔹 greeting-service (Mensagens de Saudação)
 
 - Exposição de mensagens de saudação personalizadas  
-- Possível teste de comunicação entre microserviços
 
 ---
 
@@ -59,7 +49,7 @@ O back-end é composto por diversos microserviços, cada um com funcionalidades 
 
 - Ponto único de entrada para todas as requisições externas  
 - Roteamento das requisições para o microserviço correto  
-- Autenticação e autorização centralizadas (se configurado)  
+- Autenticação e autorização centralizadas
 
 ---
 
