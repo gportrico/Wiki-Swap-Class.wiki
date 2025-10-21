@@ -6,8 +6,8 @@ Esta página funciona como **índice central** para a estrutura completa do proj
 
 ## 🔹 Módulos do Projeto
 
-- [05 ‐ Estrutura BackEnd](./Estrutura-BackEnd) → Repositório SwapClass-Microservices  
-- [Front-end](./Estrutura-FrontEnd) → Repositório SwapClass-FrontEnd
+- [[05 ‐ Estrutura BackEnd]] → Repositório SwapClass-Microservices  
+- [[Front-end]] → Repositório SwapClass-FrontEnd
 
 > Clique nos links acima para acessar a estrutura detalhada de cada módulo.
 
