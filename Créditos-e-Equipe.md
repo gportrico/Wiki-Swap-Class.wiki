@@ -11,7 +11,7 @@ Este projeto foi desenvolvido por alunos universitários como parte de uma disci
 - **Vitor Milani**
 
 ### 🏫 Instituição
-Projeto acadêmico desenvolvido como entrega de avaliação na disciplina de PROJETO, DESIGN E ENGENHARIA DE PROCESSOS.
+Projeto acadêmico desenvolvido como entrega de avaliação na disciplina de Projeto, Design e Engenharia de Processos pela Instituição Atitus Educação.
 
 ---
 
