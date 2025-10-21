@@ -4,7 +4,7 @@ Esta página funciona como **índice central** para a estrutura completa do proj
 
 ---
 
-## 🔹 Módulos do Projeto
+## 🧩 Módulos do Projeto
 
 - [[05 ‐ Estrutura BackEnd]] → Repositório SwapClass-Microservices  
 - [[Front-end]] → Repositório SwapClass-FrontEnd
