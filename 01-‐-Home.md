@@ -7,14 +7,31 @@ Este aplicativo tem como objetivo facilitar a compra e venda de itens pessoais e
 
 # Sumário
 
+## 🔹 Introdução
+
 - [[01 ‐ Home]]
 - [[02 ‐ Visão Geral]]
+
+## 🔧 Arquitetura
+
 - [[03 ‐ Arquitetura do Sistema]]
 - [[04 ‐ Estrutura do Projeto]]
-- [[05 ‐ Estrutura BackEnd]]
+- [[05 ‐ Estrutura Back-End]]
+
+## ⚙️ Funcionalidades
+
 - [[06 ‐ Funcionalidades Principais]]
-- [[07 ‐ Funcionalidades Principais Back‐End]]
+- [[07 ‐ Funcionalidades Principais Back-End]]
+
+## 🛠️ Guia
+
 - [[08 ‐ Guia de Instalação e Execução]]
 - [[09 ‐ Tecnologias Utilizadas]]
+
+## 👥 Equipe
+
 - [[10 ‐ Créditos e Equipe]]
+
+## 🚀 Futuro
+
 - [[11 ‐ Próximos Passos]]
