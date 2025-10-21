@@ -10,7 +10,6 @@ O back-end é implementado em **Java 17 com Spring Boot**, utilizando uma arquit
 SwapClass-Microservices/
 ├── auth-service/           # Serviço de autenticação
 ├── config-service/         # Serviço de configuração centralizada
-├── configs/                # Arquivos de configuração
 ├── greeting-service/       # Serviço de saudações
 ├── currency-service/       # Serviço de conversão de moedas
 ├── discovery-service/      # Serviço de descoberta (Eureka)
