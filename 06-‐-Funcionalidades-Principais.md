@@ -4,14 +4,14 @@ Esta página funciona como índice central para as funcionalidades do projeto Sw
 
 ---
 
-## 🔹 Back-end
+## 🖥️ Back-end
 
 - [[07 ‐ Funcionalidades Principais Back‐End]] 
   Descreve as funcionalidades de cada microserviço, incluindo autenticação, produtos, pedidos, conversão de moedas, gateway, discovery e configuração centralizada.
 
 ---
 
-## 🔹 Front-end
+## 🌐 Front-end
 
 - [Funcionalidades do Front-end](./Funcionalidades-Principais-FrontEnd)  
   Descreve as funcionalidades do aplicativo móvel, incluindo telas, navegação, cadastro, login, listagem de produtos, trocas, chat e notificações.
