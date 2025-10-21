@@ -17,6 +17,6 @@ Esta página funciona como **índice central** para a estrutura completa do proj
 
 Além da estrutura, confira também:
 
-- [[06 - Funcionalidades Principais]]  
-- [[08 - Guia de Instalação e Execução]]  
-- [[10 - Créditos e Equipe]]
+- [[06 ‐ Funcionalidades Principais]]
+- [[08 ‐ Guia de Instalação e Execução]]
+- [[10 ‐ Créditos e Equipe]]
