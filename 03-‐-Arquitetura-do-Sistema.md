@@ -5,8 +5,9 @@ O projeto foi desenvolvido com base em uma **arquitetura de microserviços**, se
 ### 🔧 Estrutura dos Microserviços
 - **User Service** — responsável pelo cadastro e autenticação de usuários.
 - **Product Service** — gerencia o cadastro, edição e listagem de produtos.
-- **Order Service** — lida com pedidos e histórico de transações.
-- **Notification Service** — envia alertas e mensagens entre usuários.
+- **Config Service** - Configuração centralizada (Spring Cloud Config).
+- **Gateway Service**: roteamento dos microserviços.
+- **Discovery Service**: registro e descoberta de serviços.
 
 Cada microserviço possui sua própria base de dados e se comunica via **REST APIs**.
 
