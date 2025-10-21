@@ -7,8 +7,6 @@ Este aplicativo tem como objetivo facilitar a compra e venda de itens pessoais e
 
 # Sumário
 
-# Sumário
-
 - [[01 ‐ Home]]
 - [[Swap Class 📱]]
 - [[02 ‐ Visão Geral]]
